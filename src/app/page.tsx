@@ -5,16 +5,14 @@ import emailjs from "@emailjs/browser";
 import { useEffect, useRef, useState } from "react";
 
 const galleryItems = [
-  { src: "/gallery.svg", alt: "Students together on campus" },
-  { src: "/gallery.svg", alt: "School activity highlight" },
-  { src: "/gallery.svg", alt: "Campus moment" },
-  { src: "/gallery.svg", alt: "Students collaborating" },
-  { src: "/gallery.svg", alt: "Classroom scene" },
-  { src: "/gallery.svg", alt: "Student achievement" },
-  { src: "/gallery.svg", alt: "Paradise Hope school image" },
-  { src: "/gallery.svg", alt: "School cover image" },
-  { src: "/gallery.svg", alt: "Mid-present school image" },
-  { src: "/gallery.svg", alt: "Emergency school image" },
+  { src: "/gallery.jpg", alt: "Students together on campus" },
+  { src: "/gallery-1.jpeg", alt: "School activity highlight" },
+  { src: "/gallery-2.jpg", alt: "Campus moment" },
+  { src: "/gallery-3.jpg", alt: "Students collaborating" },
+  { src: "/gallery-4.png", alt: "Classroom scene" },
+  { src: "/gallery-5.jpg", alt: "Student achievement" },
+  { src: "/gallery-6.jpeg", alt: "Paradise Hope school image" },
+  { src: "/gallery-7.JPG", alt: "School cover image" },
 ];
 
 const highlights = [
@@ -155,7 +153,7 @@ export default function Home() {
       <main className="w-full overflow-hidden bg-surface shadow-[0_28px_90px_rgba(20,63,43,0.18)]">
         <section className="relative isolate min-h-[560px] overflow-hidden px-6 pb-12 pt-9 sm:px-10 lg:px-14 lg:pt-12">
           <Image
-            src="/hero.svg"
+            src="/hero.jpg"
             alt="School campus"
             fill
             sizes="100vw"
@@ -166,11 +164,20 @@ export default function Home() {
           <div className="absolute inset-0 bg-[radial-gradient(circle_at_80%_18%,rgba(255,255,255,0.15),transparent_32%)]" />
 
           <nav className="reveal-up relative z-10 flex items-center justify-between gap-4 text-white">
-            <div>
-              <p className="text-[20px] font-semibold tracking-[0.24em] text-[#c7ddc2]">
-                PARADISE HOPE INTERNATIONAL SCHOOL
-              </p>
-              <p className="text-sm text-white/75">&quot;Nyansa mfiase ne Onyankopon suro&quot;</p>
+            <div className="flex items-center gap-3">
+              <Image
+                src="/logo.jpg"
+                alt="Paradise Hope International School logo"
+                width={52}
+                height={52}
+                className="h-12 w-12 shrink-0 object-contain"
+              />
+              <div>
+                <p className="text-[20px] font-semibold tracking-[0.24em] text-[#c7ddc2]">
+                  PARADISE HOPE INTERNATIONAL SCHOOL
+                </p>
+                <p className="text-sm text-white/75">&quot;Nyansa mfiase ne Onyankopon suro&quot;</p>
+              </div>
             </div>
             <a
               href="#admissions"
@@ -213,7 +220,7 @@ export default function Home() {
 
         <section className="grid gap-10 px-6 py-12 sm:px-10 lg:grid-cols-[1fr_1fr] lg:px-14 lg:py-16">
           <div className="relative overflow-hidden rounded-3xl">
-            <Image src="/campus.svg" alt="Students on campus" width={1200} height={800} className="h-full min-h-[330px] w-full object-cover" />
+            <Image src="/window.jpg" alt="Students on campus" width={1200} height={800} className="h-full min-h-[330px] w-full object-cover" />
           </div>
           <div className="flex flex-col justify-center">
             <p className="text-xs font-bold tracking-[0.2em] text-accent">ABOUT OUR SCHOOL</p>
@@ -297,13 +304,13 @@ export default function Home() {
 
               <button
                 type="button"
-                onClick={() => setLightboxIndex(9)}
+                onClick={() => setLightboxIndex(0)}
                 className="group relative col-span-1 row-span-1 overflow-hidden rounded-2xl lg:col-span-1 lg:row-span-1 lg:rotate-[0.3deg] lg:hover:rotate-0"
                 aria-label="Open gallery image"
               >
                 <Image
-                  src={galleryItems[9].src}
-                  alt={galleryItems[9].alt}
+                  src={galleryItems[0].src}
+                  alt={galleryItems[0].alt}
                   fill
                   sizes="(min-width: 1024px) 20vw, 100vw"
                   className="object-cover transition duration-500 group-hover:scale-105"

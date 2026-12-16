@@ -17,9 +17,9 @@ export const metadata: Metadata = {
   description:
     "Paradise Hope International School is a school community focused on character, creativity, and academic excellence.",
   icons: {
-    icon: "/logo.svg",
-    shortcut: "/logo.svg",
-    apple: "/logo.svg",
+    icon: "/logo.jpg",
+    shortcut: "/logo.jpg",
+    apple: "/logo.jpg",
   },
 };
 
