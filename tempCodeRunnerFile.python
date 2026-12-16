@@ -1,0 +1,10 @@
+print("About me card")
+print("")
+fName = input("First name: ")   
+sName = input("Surname: ")
+birthDate = input("Date of birth: ")
+placeBirth = input("Place of birth: ")
+hobby = input("Hobby: ")
+
+print("+--------------------+")
+print("|\tAbout me\t")
