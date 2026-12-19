@@ -151,7 +151,7 @@ export default function Home() {
   return (
     <div className="flex flex-1">
       <main className="w-full overflow-hidden bg-surface shadow-[0_28px_90px_rgba(20,63,43,0.18)]">
-        <section className="relative isolate min-h-[560px] overflow-hidden px-6 pb-12 pt-9 sm:px-10 lg:px-14 lg:pt-12">
+        <section className="relative isolate h-[6.85in] overflow-hidden px-6 pb-6 pt-6 sm:px-10 lg:px-14">
           <Image
             src="/hero.jpg"
             alt="School campus"
@@ -170,7 +170,7 @@ export default function Home() {
                 alt="Paradise Hope International School logo"
                 width={52}
                 height={52}
-                className="h-12 w-12 shrink-0 object-contain"
+                className="h-10 w-10 shrink-0 object-contain"
               />
               <div>
                 <p className="text-[20px] font-semibold tracking-[0.24em] text-[#c7ddc2]">
@@ -191,12 +191,12 @@ export default function Home() {
             </a>
           </nav>
 
-          <div className="relative z-10 mt-11 grid gap-9 lg:grid-cols-[1.18fr_0.82fr] lg:items-end">
-            <div className="space-y-5">
-              <h1 className="reveal-up reveal-up-delay-1 font-display text-4xl leading-tight text-white sm:text-5xl lg:text-6xl">
+          <div className="relative z-10 mt-6 grid gap-6 lg:grid-cols-[1.18fr_0.82fr] lg:items-end">
+            <div className="space-y-3">
+              <h1 className="reveal-up reveal-up-delay-1 font-display text-4xl leading-[1.1] text-white sm:text-4xl lg:text-5xl">
                 A legacy of academic distinction dedicated to holistic intellectual growth.
               </h1>
-              <p className="reveal-up reveal-up-delay-2 max-w-xl text-base leading-8 text-[#ecf2eb] sm:text-lg">
+              <p className="reveal-up reveal-up-delay-2 max-w-xl text-sm leading-6 text-[#ecf2eb] sm:text-base">
                 Our single-campus community equips students from early childhood through graduation to lead with conviction, serve with compassion, and pursue excellence.
               </p>
               <div className="reveal-up reveal-up-delay-3 flex flex-wrap gap-3">
