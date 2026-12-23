@@ -151,7 +151,7 @@ export default function Home() {
   return (
     <div className="flex flex-1">
       <main className="w-full overflow-hidden bg-surface shadow-[0_28px_90px_rgba(20,63,43,0.18)]">
-        <section className="relative isolate h-[6.85in] overflow-hidden px-6 pb-6 pt-6 sm:px-10 lg:px-14">
+        <section className="relative isolate min-h-[6.85in] overflow-hidden px-6 pb-6 pt-6 sm:px-10 lg:h-[6.85in] lg:px-14">
           <Image
             src="/hero.jpg"
             alt="School campus"
@@ -163,8 +163,8 @@ export default function Home() {
           <div className="absolute inset-0 bg-gradient-to-r from-[#0f3525]/90 via-[#0f3525]/78 to-[#0f3525]/45" />
           <div className="absolute inset-0 bg-[radial-gradient(circle_at_80%_18%,rgba(255,255,255,0.15),transparent_32%)]" />
 
-          <nav className="reveal-up relative z-10 flex items-center justify-between gap-4 text-white">
-            <div className="flex items-center gap-3">
+          <nav className="reveal-up relative z-10 flex items-center justify-between gap-2 text-white sm:gap-4">
+            <div className="flex min-w-0 flex-1 items-center gap-2 sm:gap-3">
               <Image
                 src="/logo.jpg"
                 alt="Paradise Hope International School logo"
@@ -172,11 +172,11 @@ export default function Home() {
                 height={52}
                 className="h-10 w-10 shrink-0 object-contain"
               />
-              <div>
-                <p className="text-[20px] font-semibold tracking-[0.24em] text-[#c7ddc2]">
+              <div className="min-w-0">
+                <p className="break-words text-[11px] font-semibold leading-4 tracking-[0.12em] text-[#c7ddc2] sm:text-[20px] sm:leading-normal sm:tracking-[0.24em]">
                   PARADISE HOPE INTERNATIONAL SCHOOL
                 </p>
-                <p className="text-sm text-white/75">&quot;Nyansa mfiase ne Onyankopon suro&quot;</p>
+                <p className="text-[11px] leading-4 text-white/75 sm:text-sm sm:leading-normal">&quot;Nyansa mfiase ne Onyankopon suro&quot;</p>
               </div>
             </div>
             <a
@@ -185,7 +185,7 @@ export default function Home() {
                 event.preventDefault();
                 setIsApplicationOpen(true);
               }}
-              className="rounded-full bg-brand px-6 py-3 text-sm font-semibold text-white shadow-[0_8px_18px_rgba(15,53,37,0.35)] transition hover:bg-brand-strong"
+              className="shrink-0 whitespace-nowrap rounded-full bg-brand px-4 py-2 text-sm font-semibold text-white shadow-[0_8px_18px_rgba(15,53,37,0.35)] transition hover:bg-brand-strong sm:px-6 sm:py-3"
             >
               APPLY NOW
             </a>
@@ -193,7 +193,7 @@ export default function Home() {
 
           <div className="relative z-10 mt-6 grid gap-6 lg:grid-cols-[1.18fr_0.82fr] lg:items-end">
             <div className="space-y-3">
-              <h1 className="reveal-up reveal-up-delay-1 font-display text-4xl leading-[1.1] text-white sm:text-4xl lg:text-5xl">
+              <h1 className="reveal-up reveal-up-delay-1 font-display text-3xl leading-[1.1] text-white sm:text-4xl lg:text-5xl">
                 A legacy of academic distinction dedicated to holistic intellectual growth.
               </h1>
               <p className="reveal-up reveal-up-delay-2 max-w-xl text-sm leading-6 text-[#ecf2eb] sm:text-base">
